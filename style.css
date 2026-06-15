@@ -1,0 +1,1240 @@
+
+
+
+
+ 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 200px;
+  height: 100vh;
+  background-color: #111;
+  padding-top: 0px;
+}
+
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 20px 0;
+  text-align: center;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00bcd4;
+}
+
+
+main {
+  margin-left: 220px;
+  padding: 20px;
+}
+
+
+section {
+  margin-bottom: 80px;
+}
+
+.my-new-button,
+.my-new-button-2 {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #00bcd4;
+  color: white;
+  text-decoration: none;
+  
+}
+
+.my-new-button:hover,
+.my-new-button-2:hover {
+  background-color: #0097a7;
+}
+
+
+#section-1 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+
+nav ul li:nth-child(1) a {
+  color: #ff5252;
+}
+
+nav ul li:nth-child(2) a {
+  color: #ff9800;
+}
+
+nav ul li:nth-child(3) a {
+  color: #4caf50;
+}
+
+nav ul li:nth-child(4) a {
+  color: #2196f3;
+}
+
+nav ul li:nth-child(5) a {
+  color: #9c27b0;
+}
+
+nav ul li:nth-child(6) a {
+  color: #00bcd4;
+}
+
+
+nav ul li a:hover {
+  color: white;
+  background-color: #333;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+
+nav ul li a:active {
+  background-color: #00bcd4;
+  color: black;
+}
+
+#section-1 {
+  color: #ff5252;
+}
+#section-1 + a {
+  background-color: #ff5252;
+}
+
+
+#section-2 {
+  color: #ff9800;
+}
+#section-2 + a {
+  background-color: #ff9800;
+}
+
+
+#section-3 {
+  color: #4caf50;
+}
+#section-3 + a {
+  background-color: #4caf50;
+}
+
+#section-4 {
+  color: #2196f3;
+}
+#section-4 + a {
+  background-color: #2196f3;
+}
+
+
+#section-5 {
+  color: #9c27b0;
+}
+#section-5 + a {
+  background-color: #9c27b0;
+}
+
+
+#section-6 {
+  color: #00bcd4;
+}
+#section-6 + a {
+  background-color: #00bcd4;
+}
+.my-new-button:hover,
+.my-new-button-2:hover {
+  background-color: #888; 
+  color: black;         
+  transform: scale(1.05);
+  
+  
+}
+
+
+#my-circle{ fill:#00bcd4;
+  transition: 0.3s all;
+}
+#my-circle:hover{ fill:#d4002a;
+ 
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+
+.top-banner {
+  background-color: green;
+  text-align: center;
+  padding: 30px;
+  border-bottom: 3px solid black;
+}
+
+
+.top-banner h2 {
+  color: white;
+  margin: 20px;
+  font-size: 40px;
+}
+
+
+table {
+  width: 100%;
+}
+
+
+.sidebar-menu {
+  background-color: #111111;
+  width: 160px;
+  min-width: 160px;
+}
+
+
+.sidebar-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.sidebar-menu a:hover {
+  color: #00bcd4; 
+}
+
+
+section {
+  background-color: white;
+  border: 3px solid black;
+  margin-bottom: 25px;
+  padding: 20px;
+}
+
+section h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.prize-button {
+  padding: 20px 70px;
+  font-size: 18px;
+  border-radius: 720px;
+  background: rgb(172, 17, 17);
+  color: white;
+  transition: transform 0.6s ease;
+  cursor: pointer;
+}
+
+.prize-button:hover {
+  transform: rotate(360deg);
+}
+
+svg {
+  border: 1px solid black;
+  width: 300px;
+  overflow: visible
+}
+
+button {
+  transition: all 0.1s;
+}
+
+.bad-popup {
+  position: absolute;
+  bottom: 10px;
+ 
+  left: 10px;
+  background: #ffffff;
+
+  padding: 10px;
+  z-index: 100;
+  transition: all 0.3s;
+}
+
+.close-btn {
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.bad-popup:hover {
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: black !important;
+  color: lime !important;
+  font-size: 24px;
+  text-align: center;
+  padding-top: 60px;
+}
+
+.bad-popup:hover span {
+  display: none;
+  
+}
+
+.bad-popup:hover::after {
+  content: "YOU MUST ACCEPT ALL TERMS AND CONDITIONS TO LEAVE!!! :D";
+  display: block;
+}
+
+
+
+.fake-menu-container {
+  position: relative;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.menu-checkbox {
+  display: none; 
+}
+
+.hamburger-icon {
+  display: block;
+  cursor: pointer;
+}
+
+
+.hamburger-icon span {
+  display: block;
+  width: 35px;
+  height: 5px;
+  background-color: black;
+  margin: 6px 0;
+  transition: 0.3s;
+}
+
+.burger-joke {
+  display: none;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.menu-checkbox:checked ~ .burger-joke {
+  display: block; 
+}
+
+.menu-checkbox:checked ~ .hamburger-icon {
+  display: none; 
+}
+
+
+.bad-grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; 
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.grid-item {
+  background: lightgray;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  border: 1px solid black;
+  font-size: 16px;
+}
+
+
+@media (max-width: 600px) {
+  .bad-grid-container {
+  
+    grid-template-columns: 1fr; 
+  }
+
+  
+  .item-1 {
+    grid-row: 3;
+    font-size: 5px;
+  }
+  
+  .item-2 {
+    grid-row: 1; 
+    background-color: black !important;
+    color: black !important;
+  }
+
+  .item-3 {
+    grid-row: 2; 
+    transform: rotate(180deg); 
+  }
+}
+
+/* تنظیمات کانتینر به صورت فلکس باکس */
+.bad-checkbox-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 5px;
+  width: 400px;
+  margin: 0 auto;
+}
+
+
+.runaway-checkbox {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease; 
+}
+
+.checkbox-text {
+  font-weight: bold;
+}
+
+
+.runaway-checkbox:hover {
+  
+  transform: translateX(180px);
+}
+
+
+.crazy-spinner {
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+
+.micro-btn {
+  padding: 12px 24px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 2px solid black;
+}
+
+.b1:hover { font-size: 2px; }
+
+.b2:hover { transform: rotate(180deg); }
+
+.b3:hover { background: black; color: black; }
+
+.b4:hover { padding: 0px; font-size: 10px; }
+
+.b5:hover { cursor: not-allowed; background: gray; }
+
+
+#section-12 p {
+  padding: 40px; 
+  font-size: 11px; 
+}
+
+/* ================= MONDRIAN SECTOR STYLES ================= */
+.mondrian-container {
+  padding: 20px; 
+  border: 1px solid black; 
+  background: lightgray;
+}
+
+.titr-mondrian, .mondrian-container h2 {
+  font-family: 'helvetica neue', Arial, sans-serif;
+  font-size: 14px;
+}
+
+.mondrian-container h2 {
+  font-weight: normal;
+  margin: 5px 0;
+}
+
+.mondrian {
+  width: 400px;
+  height: 300px;
+  margin-bottom: 20px;
+  display: grid;
+  background: black;
+  padding: 7px;
+  grid-gap: 7px;
+}
+
+.weiss1, .weiss2, .weiss3, .rot, .schwarz, .blau, .gelb { 
+  background: white; 
+  transition: background-color 0.25s ease;
+}
+
+.rot { background: red; }
+.schwarz { background: black; }
+.blau { background: blue; }
+.gelb { background: yellow; }
+
+#eins {
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+}
+#eins .rot { order: -1; }
+#eins .weiss1 { grid-row: 1/3; grid-column: 2; }
+#eins .blau { order: -1; }
+#eins .schwarz { grid-column: 1; grid-row: 2/4; }
+#eins .gelb { grid-column: 2; grid-row: 3; }
+
+#zwei {
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-areas: "a b c c" "a d g g" "f d e e";
+}
+#zwei .rot { grid-area: a;}
+#zwei .weiss1 { grid-area: b;}
+#zwei .weiss2 { grid-area: f;}
+#zwei .weiss3 { grid-area: e; }
+#zwei .blau { grid-area: c; }
+#zwei .gelb { grid-area: g; }
+#zwei .schwarz { grid-area: d;}
+
+
+
+/* ================= HAMBURGER TROLL STYLES ================= */
+.menu-icon {
+  width: 40px;
+  height: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  margin: 40px auto;
+  position: absolute;
+  left: 45%;
+  top: 80px;
+  transition: transform 0.1s ease;
+}
+
+.menu-icon .line {
+  width: 100%;
+  height: 5px;
+  background-color: #333;
+  border-radius: 5px;
+}
+
+.menu-icon.tarsu {
+  animation: larzesh 0.1s infinite alternate;
+  background-color: transparent;
+}
+
+@keyframes larzesh { /* <-- این علامت اینجا جا افتاده بود */
+  0% { transform: translate(2px, 1px) rotate(0deg); }
+  100% { transform: translate(-1px, -2px) rotate(1deg); }
+}
+
+/* ================= MIXING CIRCLES STYLES ================= */
+.circle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 180px;
+  margin-top: 20px;
+}
+
+.blend-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-left: -40px; 
+  mix-blend-mode: multiply; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.c-cyan { background-color: #00ffff; margin-left: 0; }
+.c-magenta { background-color: #ff00ff; }
+.c-yellow { background-color: #ffff00; }
+
+
+/* ================= CRAZY VOLUME STYLES ================= */
+
+
+.volume-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#crazySlider {
+  width: 200px;
+}
+
+#volumePercentage {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+#crazySlider::-webkit-slider-thumb {
+  background: black !important; 
+}
+
+#crazySlider::-moz-range-thumb {
+  background: black !important;
+}
+
+/* ================= PHONE SLIDER STYLES ================= */
+.phone-container {
+  padding: 20px;
+  border: 1px solid black;
+  background: #fdfdfd;
+  
+}
+
+.phone-container h2 {
+  font-size: 18px;
+  margin-top: 0;
+}
+
+.phone-box {
+  margin-top: 25px;
+}
+
+#phoneSlider {
+  width: 100%;
+  cursor: pointer;
+}
+
+#phoneDisplay {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: monospace;
+  margin-top: 15px;
+  color: #333;
+}
+
+
+
+/* ================= TIME SLIDER STYLES ================= */
+.time-container {
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  height: 180px;
+  margin-left: 0;   
+  text-align: left; 
+}
+
+.time-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+#timeSlider {
+  width: 300px;
+  cursor: pointer;
+  transform-origin: center; 
+}
+
+#timeDisplay {
+  font-weight: bold;
+  font-size: 24px;
+  font-family: monospace;
+}
+
+/* ================= BIRTHDAY WHEEL STYLES ================= */
+.birthday-container {
+  padding: 20px;
+  border: 1px solid black;
+  background: #f4f4f4;
+  height: 260px; 
+  margin-left: 0;   
+  text-align: left; 
+}
+
+.birthday-box {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+#dateWheel {
+  width: 120px;
+  height: 120px;
+  border: 3px solid black;
+  border-radius: 50%; /* تبدیل به دایره */
+  position: relative;
+  background: white;
+  cursor: crosshair;
+}
+
+#wheelPointer {
+  width: 6px;
+  height: 50px;
+  background: red;
+  position: absolute;
+  top: 10px;
+  left: 57px;
+  transform-origin: bottom center;
+  transform: rotate(0deg);
+}
+
+#birthdayDisplay {
+  font-weight: bold;
+  font-size: 22px;
+  font-family: monospace;
+}
+
+/* ================= ANNOYING CHAT STYLES ================= */
+#annoyingChatBox {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 250px;
+  border: 2px solid black;
+  background: white;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+.chat-header {
+  background: #333;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header button {
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 2px 8px;
+  font-weight: bold;
+}
+
+.chat-body {
+  padding: 15px;
+  font-size: 14px;
+  background: #f9f9f9;
+  max-height: 150px;
+  overflow-y: auto; 
+}
+
+.chat-body p {
+  margin: 5px 0;
+  padding: 5px;
+  background: #eee;
+  border-radius: 4px;
+}
+
+/* ================= CONFUSING CHECKBOX STYLES ================= */
+.checkbox-container {
+ 
+  width: 100%;
+  padding: 20px;
+
+ 
+  text-align: left;
+}
+
+.checkbox-box {
+  background: #fafafa;
+  padding: 15px;
+  
+  margin-top: 15px;
+}
+
+.checkbox-label {
+  display: block;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.status-msg {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.spam-active {
+  color: red;
+  display: block;
+}
+
+.spam-deactive {
+  color: green;
+  display: none;
+}
+
+
+.toggle-spam:checked ~ .checkbox-box .spam-active {
+  display: none;
+}
+
+.toggle-spam:checked ~ .checkbox-box .spam-deactive {
+  display: block;
+}
+
+
+/* ================= COMIC SANS EFFECT STYLES ================= */
+.font-container {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  min-height: 150px;
+  text-align: left;
+  font-family: Arial, sans-serif; 
+}
+
+#crazyText {
+  transition: all 0.1s ease;
+}
+
+/* ================= CSS-ONLY BLINDING STYLES ================= */
+.blinding-container {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  min-height: 180px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.blind-checkbox {
+  display: none;
+}
+
+.content-box h2, .blinding-text {
+  color: #000000;
+  transition: color 0.1s ease;
+}
+
+.blind-btn-label {
+  display: inline-block;
+  background-color: #28a745;
+  color: white;
+  border: 1px solid #28a745;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  border-radius: 4px;
+  user-select: none;  
+  transition: all 0.1s ease;
+}
+
+/* ================= جادوی کلیک CSS (وقتی تیک باکس فعال می‌شود) ================= */
+
+.blind-checkbox:checked ~ .content-box h2,
+.blind-checkbox:checked ~ .content-box .blinding-text {
+  color: #e0e0e0;
+}
+
+.blind-checkbox:checked ~ .content-box .blind-btn-label {
+  background-color: #e0e0e0; 
+  border-color: #e0e0e0;
+  color: #ffffff;          
+}
+
+/* ================= BLINDING BUTTON STYLES ================= */
+.blinding-container {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff; 
+  min-height: 180px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+#blindBtn {
+  background-color: #28a745; 
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* ================= RACING CIRCLE STYLES ================= */
+.circle-container {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  min-height: 200px;
+  text-align: left;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.track-area {
+  position: relative;
+  width: 100%;
+  height: 100px;
+  
+  margin-top: 15px;
+  overflow: hidden; 
+}
+
+.racing-circle {
+  position: absolute;
+  top: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #ffc107;
+  color: black;
+  border-radius: 50%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  
+  animation: rushLeftToRight 0.6s infinite linear;
+}
+
+@keyframes rushLeftToRight {
+  0% {
+    left: -70px;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* ================= JUMPING RECTANGLES STYLES ================= */
+.flex-container {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  min-height: 250px;
+  text-align: left;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.flex-wrapper {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 150px;
+
+  margin-top: 15px;
+}
+
+.box-check {
+  display: none;
+}
+
+.box-item {
+  width: 25%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: transform 0.2s ease; 
+}
+
+.item-red    { background-color: #ff4d4d; }
+.item-blue   { background-color: #0066ff; }
+.item-yellow { background-color: #ffcc00; color: black; }
+
+
+#rect1:checked ~ .item-red,
+#rect3:checked ~ .item-yellow {
+  transform: translateY(-30px);
+}
+
+#rect2:checked ~ .item-blue {
+  transform: translateY(30px);
+}
+
+
+/* ================= BOMB TIMEOUT BUTTON STYLES ================= */
+.bomb-container {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  min-height: 220px;
+  text-align: left;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.bomb-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+#bombTimer {
+  width: 60px;
+  height: 60px;
+  background-color: #dc3545; 
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  
+}
+
+#bombSubmitBtn {
+  padding: 12px 25px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: not-allowed;
+  background-color: #cccccc;
+  color: #666666;
+  transition: background-color 0.1s;
+}
+
+#bombSubmitBtn:enabled {
+  background-color: #28a745;
+  color: white;
+  cursor: pointer;
+}
+
+#bombStatus {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #28a745;
+}
+
+/* ================= INFINITE FAILED DOWNLOAD STYLES ================= */
+.download-container {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  min-height: 200px;
+  text-align: left;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+#dlBtn {
+  padding: 12px 24px;
+  background-color: #007bff; /* آبی */
+  color: white;
+  border: none;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#dlIcon {
+  display: inline-block;
+}
+
+.spinning {
+  animation: spin 0.8s infinite linear;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+#dlError {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  font-weight: bold;
+  display: none;  
+}
+
+/* ================= COLOR BLENDER STYLES ================= */
+.blender-container {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  min-height: 250px;
+  text-align: left;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.blender-canvas {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  background-color: #ffffff;
+  margin-top: 15px;
+  overflow: hidden; 
+}
+
+.mix-circle {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  cursor: pointer;
+  mix-blend-mode: multiply; 
+  transition: all 0.2s ease-out; 
+}
+
+.circle-cyan {
+  background-color: #00ffff;
+  top: 20px;
+  left: 40px;
+}
+
+.circle-magenta {
+  background-color: #ff00ff;
+  top: 50px;
+  left: 90px;
+}
+
+.circle-yellow {
+  background-color: #ffff00;
+  top: 30px;
+  left: 150px;
+}
+
+
+
+/* ================= COLOR BLENDER SECTION 32 STYLES ================= */
+.blender-section-32 {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  min-height: 250px;
+  text-align: left;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.circle-box-32 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 180px;
+  margin-top: 20px;
+}
+
+.blend-item-32 {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-left: -40px; 
+  mix-blend-mode: multiply; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.color-cyan-32    { background-color: #00ffff; margin-left: 0; }
+.color-magenta-32 { background-color: #ff00ff; }
+.color-yellow-32  { background-color: #ffff00; }
+
+
+/* ================= PIANO GRAPH STYLES ================= */
+.piano-section {
+  display: block;
+  width: 100%;
+  padding: 20px;
+  border: 1px solid black;
+  background: #ffffff;
+  margin-bottom: 20px;
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+
+
+.piano-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 180px;
+  background-color: #111111; /* پس‌زمینه مشکی برای جلوه بیشتر */
+  padding: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* استایل هر کدام از ۵۰ خط باریک */
+.piano-bar {
+  flex: 1;
+  height: 60px; /* قد اولیه خط‌ها */
+  background-color: #00ffff; /* رنگ فیروزه‌ای زنده */
+  margin: 0 1px; /* فاصله بسیار کم بین خط‌ها */
+  border-radius: 2px;
+  
+  transform-origin: bottom; 
+  
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.piano-bar.active {
+  transform: scaleY(2.5); /* قد خط ۲.۵ برابر بلندتر میشه */
+  background-color: #ff00ff; /* رنگش هم هم‌زمان بنفش میشه */
+}
+
+.header-circle {
+  position: absolute;
+  top: -20px;
+  border-radius: 50%;
+  opacity: 0.7; /* کمی شفاف برای رو مخ بودن بیشتر */
+  pointer-events: none; /* که ماوس کاربر به دایره‌ها گیر نکند */
+  animation: fallDown linear infinite;
+}
+
+@keyframes fallDown {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(150px) rotate(360deg); /* تا انتهای هدر سقوط میکنند */
+    opacity: 0;
+  }
+}
